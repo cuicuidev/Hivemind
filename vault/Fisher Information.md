@@ -1,4 +1,4 @@
-#probability #math/information-theory #data-science/modeling #math/stats/uncertainty #math/stats/frequentist
+#math/probability #math/information-theory #data-science/modeling #math/stats/uncertainty #math/stats/frequentist
 
 **Fisher Information** quantifies the amount of information that an observable [[Statistical Variable|random variable]] $X$ carries about an unknown parameter $\theta$ upon which the probability of $X$ depends. Formally, it measures the precision with which we can estimate the parameter $\theta$ from a [[Sample|sample]].
 
