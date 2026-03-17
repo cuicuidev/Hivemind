@@ -38,7 +38,7 @@ As the graph grows, tagging conventions, linking guidelines, and friction points
 
 Right now, the focus is on populating the vault. To maintain graph coherence as the repository scales, we plan to figure out and implement several automated workflows down the line:
 
-*   **Guidelines and conventions (current):** 
+*   **Guidelines and conventions (current):** As mentioned above, tagging conventions, linking guidelines, and friction points need to be addressed and formalized.
 *   **Automated Link Suggestions:** Implementing GitHub Actions to analyze incoming PRs and suggest relevant backlinks and tags to existing nodes via embedding KNN search, ensuring new notes do not become isolated.
 *   **Static Normalization Passes:** Automated formatting checks on incoming PRs to ensure structural consistency across the vault before merging.
 *   **Vector Database Integration:** Eventually integrating the finalized static content into a relational database to enable RAG, allowing users and LLMs to semantically query the collective knowledge base.
